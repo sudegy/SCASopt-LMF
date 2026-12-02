@@ -1,5 +1,9 @@
 # SCASopt-LMF
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python 3.9](https://img.shields.io/badge/Python-3.9-blue.svg)](https://www.python.org/downloads/release/python-3922/)
+[![Journal: IEEE Access](https://img.shields.io/badge/Journal-IEEE%20Access-00629B.svg)](https://ieeeaccess.ieee.org/)
+
 **Superpixel-Based Crown Apex Suitability Surface with Local Maximum Filtering for Individual Treetop Detection in High-Resolution UAV RGB Orthophotos**
 
 This repository provides the Python implementation of SCASopt-LMF for individual treetop detection in high-resolution UAV RGB orthophotos. The framework selects site-specific SLIC, SCAS-weight, and LMF parameters using calibration crown polygons. Karadere (Türkiye) and Perm (Russia) were evaluated independently in the accompanying article.
@@ -25,6 +29,21 @@ This repository provides the Python implementation of SCASopt-LMF for individual
 | Final-test F1 | 0.8460 | 0.8082 |
 
 The seven final SCAS component weights for each area are supplied at **full floating-point precision** in the linked parameter files, together with the shared weight-bank seed and the chosen zero-based candidate index. The published configurations are specific to the respective study areas and are not default parameters for new imagery.
+
+## Repository structure
+
+```text
+SCASopt-LMF/
+├── scasopt_lmf.py                 SCASopt-LMF implementation (calibration, detection and evaluation)
+├── run_scasopt_lmf.ipynb          Minimal Jupyter entry point
+├── verify_final_parameters.py     Verification of the final calibrated parameters
+├── configs/
+│   ├── final_parameters.json      Final calibrated configurations for Karadere and Perm
+│   └── final_parameters.csv       Tabular export of the final configurations
+├── requirements.txt               Python dependencies
+├── CITATION.cff                   Citation metadata
+└── LICENSE                        MIT License
+```
 
 ## Required inputs
 
