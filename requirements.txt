@@ -1,0 +1,10 @@
+numpy>=1.24,<3
+pandas>=2.0,<3
+scipy>=1.10,<2
+scikit-image>=0.21,<1
+rasterio>=1.3,<2
+geopandas>=0.14,<2
+shapely>=2.0,<3
+pyproj>=3.6,<4
+numba>=0.59,<1
+notebook>=7,<8

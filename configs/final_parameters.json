@@ -1,0 +1,144 @@
+{
+  "method": "SCASopt-LMF",
+  "description": "Site-specific final parameter configurations selected by the SCASopt-LMF calibration protocol.",
+  "source": "Parameter configurations from the original Karadere and Perm experiments, reported in Tables I and II of the associated manuscript.",
+  "component_order": [
+    "Lmean_n",
+    "Lbmean_n",
+    "CCA_s",
+    "IBAE_s",
+    "NBPI_n",
+    "BVI_suit",
+    "PPI_suit"
+  ],
+  "candidate_weight_bank": {
+    "count": 1000,
+    "random_seed": 424284,
+    "first_vector": "equal 1/7 weights",
+    "remaining_vectors": "999 Dirichlet(1,...,1) draws using numpy.random.default_rng",
+    "sha256_float64_bytes": "27e7c51ac9080d9f60cf5cfc94493519782279c71e85b07a1b598ae6f02a11f8",
+    "indexing": "zero-based"
+  },
+  "tile_protocol": {
+    "grid_rows": 2,
+    "grid_columns": 5,
+    "calibration": [
+      1,
+      5,
+      9
+    ],
+    "internal_validation": [
+      3,
+      7
+    ],
+    "final_test": [
+      2,
+      4,
+      6,
+      8,
+      10
+    ]
+  },
+  "selection_objective": "Pooled F1 over calibration tiles; no re-optimization on internal validation or final test",
+  "sites": {
+    "Karadere": {
+      "source_notebook": "TR_01_SCASopt_LMF_ITC_REV_RUNTIME.ipynb",
+      "slic": {
+        "target_superpixel_diameter_m": 0.6,
+        "requested_n_segments": 35345,
+        "compactness": 20.0,
+        "sigma": 0.5,
+        "resulting_n_segments": 31931,
+        "mean_equivalent_superpixel_diameter_m": 0.631,
+        "config_id": "n35345_c20p0_s0p5"
+      },
+      "lmf": {
+        "radius_factor": 0.95,
+        "radius_m": 1.6,
+        "diameter_m": 3.2,
+        "median_calibration_crown_radius_m_rounded": 1.6782
+      },
+      "component_weight_bank_index_zero_based": 683,
+      "reference_counts": {
+        "calibration": 145,
+        "internal_validation": 104,
+        "final_test": 279,
+        "total": 528
+      },
+      "f1_scores": {
+        "calibration": 0.8339,
+        "internal_validation": 0.898,
+        "final_test": 0.846
+      },
+      "final_test": {
+        "TP": 217,
+        "FN": 62,
+        "FP": 17,
+        "FP_outside": 11,
+        "duplicates": 6,
+        "recall": 0.7778,
+        "precision": 0.9274,
+        "f1": 0.846
+      },
+      "scas_component_weights": {
+        "Lmean_n": 0.12979404597817407,
+        "Lbmean_n": 0.6023157980146263,
+        "CCA_s": 0.04679397566361889,
+        "IBAE_s": 0.05397214079727087,
+        "NBPI_n": 0.010927608938882092,
+        "BVI_suit": 0.032912847064733755,
+        "PPI_suit": 0.12328358354269407
+      }
+    },
+    "Perm": {
+      "source_notebook": "RUS_SCASopt_LMF_FINAL_TILECV_POOLED_SAFE(2)(3).ipynb",
+      "slic": {
+        "target_superpixel_diameter_m": 0.5,
+        "requested_n_segments": 50958,
+        "compactness": 20.0,
+        "sigma": 1.5,
+        "resulting_n_segments": 61713,
+        "mean_equivalent_superpixel_diameter_m": 0.454,
+        "config_id": "n50958_c20p0_s1p5"
+      },
+      "lmf": {
+        "radius_factor": 1.1,
+        "radius_m": 1.8,
+        "diameter_m": 3.6,
+        "median_calibration_crown_radius_m_rounded": 1.6361
+      },
+      "component_weight_bank_index_zero_based": 174,
+      "reference_counts": {
+        "calibration": 167,
+        "internal_validation": 114,
+        "final_test": 286,
+        "total": 567
+      },
+      "f1_scores": {
+        "calibration": 0.8129,
+        "internal_validation": 0.8037,
+        "final_test": 0.8082
+      },
+      "final_test": {
+        "TP": 217,
+        "FN": 69,
+        "FP": 34,
+        "FP_outside": 16,
+        "duplicates": 18,
+        "recall": 0.7587,
+        "precision": 0.8645,
+        "f1": 0.8082
+      },
+      "scas_component_weights": {
+        "Lmean_n": 0.36060024487859754,
+        "Lbmean_n": 0.15261971814467337,
+        "CCA_s": 0.05507679650549768,
+        "IBAE_s": 0.013180825287225178,
+        "NBPI_n": 0.18913247960963384,
+        "BVI_suit": 0.004943866390510482,
+        "PPI_suit": 0.22444606918386195
+      }
+    }
+  },
+  "availability_notice": "RGB orthophotos and individual-tree crown reference polygons are not distributed in this repository."
+}

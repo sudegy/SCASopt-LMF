@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the related IEEE Access journal article when using SCASopt-LMF."
+title: "SCASopt-LMF: Superpixel-Based Crown Apex Suitability with Local Maximum Filtering"
+authors:
+  - family-names: "Yel"
+    given-names: "Sude Gül"
+  - family-names: "Tunç Görmüş"
+    given-names: "Esra"
+  - family-names: "Kefauver"
+    given-names: "Shawn Carlisle"
+preferred-citation:
+  type: article
+  title: "Superpixel-Based Crown Apex Suitability Surface for Individual Treetop Detection in High-Resolution UAV RGB Orthophotos"
+  authors:
+    - family-names: "Yel"
+      given-names: "Sude Gül"
+    - family-names: "Tunç Görmüş"
+      given-names: "Esra"
+    - family-names: "Kefauver"
+      given-names: "Shawn Carlisle"
+  journal: "IEEE Access"
