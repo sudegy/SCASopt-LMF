@@ -2,7 +2,8 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.9](https://img.shields.io/badge/Python-3.9-blue.svg)](https://www.python.org/downloads/release/python-3922/)
-[![Journal: IEEE Access](https://img.shields.io/badge/Journal-IEEE%20Access-00629B.svg)](https://ieeeaccess.ieee.org/)
+[![Journal: IEEE Access](https://img.shields.io/badge/Journal-IEEE%20Access-00629B.svg)](https://doi.org/10.1109/ACCESS.2026.3761312)
+[![DOI](https://img.shields.io/badge/DOI-10.1109%2FACCESS.2026.3761312-blue.svg)](https://doi.org/10.1109/ACCESS.2026.3761312)
 
 **Superpixel-Based Crown Apex Suitability Surface with Local Maximum Filtering for Individual Treetop Detection in High-Resolution UAV RGB Orthophotos**
 
@@ -84,9 +85,20 @@ This implementation covers the SCASopt-LMF calibration and detection workflow. T
 
 ## Citation
 
-If you use this algorithm, please cite the associated scientific article. GitHub's **Cite this repository** option is configured in [`CITATION.cff`](CITATION.cff) to prefer the journal article.
+If you use this code or the SCASopt-LMF method in your research, please cite the associated journal article. GitHub's **Cite this repository** option is configured in [`CITATION.cff`](CITATION.cff) to prefer this article.
 
-Yel, S. G., Tunç Görmüş, E., and Kefauver, S. C. *Superpixel-Based Crown Apex Suitability Surface for Individual Treetop Detection in High-Resolution UAV RGB Orthophotos*. **IEEE Access** (bibliographic details and DOI to be added once assigned).
+> S. G. Yel, E. Tunç Görmüş, and S. C. Kefauver, "Superpixel-Based Crown Apex Suitability Surface for Individual Treetop Detection in High-Resolution UAV RGB Orthophotos," *IEEE Access*, 2026, doi: [10.1109/ACCESS.2026.3761312](https://doi.org/10.1109/ACCESS.2026.3761312).
+
+```bibtex
+@article{Yel2026SCASoptLMF,
+  author  = {Yel, Sude G{\"u}l and Tun{\c{c}} G{\"o}rm{\"u}{\c{s}}, Esra and Kefauver, Shawn Carlisle},
+  title   = {Superpixel-Based Crown Apex Suitability Surface for Individual Treetop Detection in High-Resolution {UAV} {RGB} Orthophotos},
+  journal = {IEEE Access},
+  year    = {2026},
+  doi     = {10.1109/ACCESS.2026.3761312},
+  note    = {Early Access}
+}
+```
 
 ## Data availability
 
