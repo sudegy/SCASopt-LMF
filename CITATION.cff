@@ -1,21 +1,50 @@
 cff-version: 1.2.0
-message: "Please cite the related IEEE Access journal article when using SCASopt-LMF."
+message: "If you use SCASopt-LMF, please cite the related IEEE Access journal article listed under preferred-citation."
 title: "SCASopt-LMF: Superpixel-Based Crown Apex Suitability with Local Maximum Filtering"
+type: software
 authors:
   - family-names: "Yel"
     given-names: "Sude Gül"
+    orcid: "https://orcid.org/0000-0001-9975-8345"
+    affiliation: "Artvin Coruh University"
   - family-names: "Tunç Görmüş"
     given-names: "Esra"
+    orcid: "https://orcid.org/0000-0002-3334-2061"
+    affiliation: "Karadeniz Technical University"
   - family-names: "Kefauver"
     given-names: "Shawn Carlisle"
+    orcid: "https://orcid.org/0000-0002-1687-1965"
+    affiliation: "University of Barcelona"
+repository-code: "https://github.com/sudegy/SCASopt-LMF"
+license: MIT
+keywords:
+  - individual treetop detection
+  - individual tree detection
+  - superpixel
+  - SLIC
+  - local maximum filtering
+  - UAV
+  - RGB orthophoto
+  - remote sensing
+  - forestry
 preferred-citation:
   type: article
   title: "Superpixel-Based Crown Apex Suitability Surface for Individual Treetop Detection in High-Resolution UAV RGB Orthophotos"
   authors:
     - family-names: "Yel"
       given-names: "Sude Gül"
+      orcid: "https://orcid.org/0000-0001-9975-8345"
     - family-names: "Tunç Görmüş"
       given-names: "Esra"
+      orcid: "https://orcid.org/0000-0002-3334-2061"
     - family-names: "Kefauver"
       given-names: "Shawn Carlisle"
+      orcid: "https://orcid.org/0000-0002-1687-1965"
   journal: "IEEE Access"
+  year: 2026
+  publisher:
+    name: "Institute of Electrical and Electronics Engineers (IEEE)"
+  issn: "2169-3536"
+  doi: "10.1109/ACCESS.2026.3761312"
+  url: "https://doi.org/10.1109/ACCESS.2026.3761312"
+  status: advance-online
